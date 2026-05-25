@@ -1,0 +1,19 @@
+{
+  "name": "hash-demo",
+  "version": "1.0.0",
+  "description": "Demo de funções de hash SHA: segurança e eficiência",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "manager": "ts-node src/index.ts --demo=manager",
+    "bruteforce": "ts-node src/index.ts --demo=bruteforce",
+    "watcher": "ts-node src/index.ts --demo=watcher"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
